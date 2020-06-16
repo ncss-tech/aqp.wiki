@@ -1,9 +1,16 @@
 
 ## Overview
+This document outlines some general guidelines for maintaining consistency in coding style, introduction of breaking changes, documentation, and overall design within `aqp`. We should adhere to these suggestions to the extent that the they are helpful; none of us have the time to constantly nit-pick each other's work.
+
+As we move forward, we should all strive to keep the main branch reserved for **working**, **documented**, and **well-tested** code.
 
 ## Other People's Code
+Please be considerate when making suggestions for major changes to other's code, put major change suggestions into an alternate branch, and propose via pull request.
+
 
 ## Dependencies
+Dependencies should be kept to a minimum as we move forward, with the gradual replacement of `plyr` and `reshape` functionality replaced with `data.table`.
+
 
 ## Code
 
@@ -20,7 +27,5 @@ Aspirations for now:
 ## Documentation
 
 ## Testing
-
-## Commiting Code
 
 ## CRAN Release Cycle
