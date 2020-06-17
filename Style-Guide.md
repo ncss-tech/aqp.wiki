@@ -13,7 +13,7 @@ Dependencies should be kept to a minimum as we move forward, with the gradual re
 
 
 ## Code
-See #140 for active discussion.
+See [#140](https://github.com/ncss-tech/aqp/issues/140) for active discussion.
 
 ### Function Design
 Aspirations for now:
