@@ -1,5 +1,6 @@
 
-# SoilProfileCollection Object Manipulation
+# SoilProfileCollection Objects
+   * `combine`
 
 # Graphical Summaries
 
@@ -9,7 +10,11 @@
    * `plotSPC`
    * `addBracket`
    * `addVolumeFraction`
-   * 
+   * `findOverlap`
+   * `fixOverlap`
+   * `groupedProfilePlot`
+
+
 
 # Soil Color
 
