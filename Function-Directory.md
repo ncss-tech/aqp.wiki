@@ -35,6 +35,19 @@
 
 # Soil Classification
 
+# Soil Taxonomy
+
+# Accuracy / Uncertainty
+   * `brierScore`
+   * `confusionIndex`
+   * `shannonEntropy`
+   * `summaryTauW`
+   * `tauW`
+   * `xtableTauW`
+
+
+
+
 # Miscellaneous
 
 # Example Data
