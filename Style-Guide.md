@@ -38,3 +38,9 @@ Aspirations for now:
 ## Testing
 
 ## CRAN Release Cycle
+
+## Authorship
+Package, functions, citations, documentation.
+
+
+
