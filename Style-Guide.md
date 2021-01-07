@@ -15,6 +15,14 @@ Dependencies should be kept to a minimum as we move forward, with the gradual re
 ## Code
 See [#140](https://github.com/ncss-tech/aqp/issues/140) for active discussion.
 
+### Committing to the master branch (GitHub)
+Coordination via PR (review?) is ideal (required?). 
+
+Commits should pass:
+   * tests OK `devtools::test()`
+   * `R CMD CHECK --as-cran` or `devtools::check()`
+   * PR?
+
 ### Function Design
 Aspirations for now:
    
