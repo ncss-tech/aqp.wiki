@@ -1,3 +1,6 @@
+Thanks @brownag, we can start here.
+https://github.com/ncss-tech/aqp/issues/140#issuecomment-644272670
+
 
 # SoilProfileCollection Objects
    * `combine`
