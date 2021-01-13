@@ -31,10 +31,21 @@ https://github.com/ncss-tech/aqp/issues/140#issuecomment-644272670
 ## Color Visualization
    * `previewColors`
 
+## Color Analysis
+   * `colorContrast`
+   * `colorContrastPlot`
+   * `contrastClass`
+   * `colorQuantiles`
+   * `plotColorQuantiles`
+   * `aggregateColor`
+
 
 # Soil Data Aggregation
+   * `slab`
+   * `L1_profiles`
 
 # Resampling
+   * `slice`
 
 # Soil Classification
 
