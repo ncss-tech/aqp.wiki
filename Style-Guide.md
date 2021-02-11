@@ -31,6 +31,7 @@ Aspirations for now:
    * minimal number of keystrokes, while still providing essential context as to what a function does
    * function names should include verbs -- they "do" something
    * arguments (names) that refer to the same data for similar functions should do similar things
+   * some overlap of functionality is inevitable, but should be minimized and well justified
 
 
 ## Documentation
