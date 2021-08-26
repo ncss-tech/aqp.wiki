@@ -2,5 +2,5 @@
 Preservation of original metadata.
 ```r
 # preserve original horizon designation
-hzdesgnname(modified) <- hzdesgnname(original)
+newSPC <- .transfer.metadata.aqp(originalSPC, newSPC)
 ```
