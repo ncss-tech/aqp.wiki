@@ -6,7 +6,7 @@ Please keep the main ("production") branch reserved for **working**, **documente
 
 ## Other People's Code
 
-Please be considerate when making suggestions for major changes to other's code, put major change suggestions into an alternate branch, and propose via [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests). This also applies to blocks of comments that may include notes-yet-to-be-moved to an issue or other such documentation.
+Please be considerate when making suggestions for major changes to other's code, put major change suggestions into an alternate branch, and propose via [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests). This also applies to blocks of comments that may include notes yet-to-be-moved to an issue or other such documentation.
 
 ## Dependencies
 
